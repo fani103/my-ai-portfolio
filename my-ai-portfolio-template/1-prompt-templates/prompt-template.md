@@ -23,10 +23,10 @@ AUDIENCE: Class 8 Student.
 | ChatGPT | after | 5 | 5 | 4 | 5 |
 | Gemini | before | 4 | 3 | 3 | 3 |
 | Gemini | after | 5 | 5 | 4 | 5 |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Claude | before | 5 | 3 | 5 | 4 |
+| Claude | after | 5 | 4 | 4 | 5 |
+| Copilot | before | 5 | 3 | 4 | 5 |
+| Copilot | after | 5 | 4 | 4 | 5 |
 
 ## Failure observed
 
