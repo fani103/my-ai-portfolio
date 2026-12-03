@@ -19,10 +19,10 @@ AUDIENCE: Class 8 Student.
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before | 5 | 4 | 3 | 4 |
-| ChatGPT | after | 5 | 4 | 4 | 4 |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
+| ChatGPT | before | 5 | 4 | 3 | 5 |
+| ChatGPT | after | 5 | 5 | 4 | 5 |
+| Gemini | before | 4 | 3 | 3 | 3 |
+| Gemini | after | 5 | 5 | 4 | 5 |
 | Claude | before |  |  |  |  |
 | Claude | after |  |  |  |  |
 | Copilot | before |  |  |  |  |
