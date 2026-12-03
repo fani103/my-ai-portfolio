@@ -39,7 +39,7 @@ In business, Anthropic partners with cloud providers including Palantir. From 20
 | Copilot | after | 5 | 4 | 4 | 4 |
 
 ## Failure observed
-
+The summary exceeded the word limit.
 ## Change made
 
 ## Result after change
