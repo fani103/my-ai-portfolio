@@ -30,7 +30,7 @@ user-message-to-classify : "My order has not arrived."
 | Copilot | Few | 5 | 5 | 4 | 5 |
 
 ## Failure observed
-The summary exceeded the word limit.
+
 ## Change made
 
 ## Result after change
