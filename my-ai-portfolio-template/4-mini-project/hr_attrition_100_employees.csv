@@ -1,0 +1,101 @@
+Employee_ID,Department,Job_Role,Age,Tenure_Years,Monthly_Income_INR,Overtime,Job_Satisfaction_1_to_4,Work_Life_Balance_1_to_4,Years_Since_Last_Promotion,Distance_From_Home_KM,Training_Hours_Last_Year,Manager_Rating_1_to_4,Attrition
+EMP001,Finance,Accountant,55,10,11000000,Yes,4,4,6,8,6,3,Yes
+EMP002,Research & Development,Lab Technician,55,2,11000000,Yes,2,3,4,17,1,4,No
+EMP003,Finance,Accountant,37,5,11000000,No,3,1,5,23,3,1,No
+EMP004,IT,IT Support Analyst,27,4,11000000,No,2,4,0,30,5,3,Yes
+EMP005,Sales,Sales Executive,57,8,11000000,No,1,3,4,21,4,4,No
+EMP006,Operations,Operations Manager,31,10,11000000,No,3,1,2,11,7,4,No
+EMP007,Finance,Financial Analyst,26,3,11000000,Yes,3,3,6,29,6,2,Yes
+EMP008,Finance,Financial Analyst,23,0,11000000,Yes,4,4,4,29,2,4,No
+EMP009,Sales,Sales Manager,31,10,11000000,Yes,1,3,8,30,8,4,No
+EMP010,Research & Development,Research Scientist,55,2,11000000,Yes,4,3,4,13,3,2,Yes
+EMP011,Research & Development,Research Scientist,56,19,11000000,Yes,4,2,2,23,1,3,Yes
+EMP012,Operations,Operations Manager,50,6,11000000,No,2,1,8,6,2,2,Yes
+EMP013,IT,Software Engineer,40,18,11000000,No,2,4,6,1,6,3,Yes
+EMP014,Finance,Accountant,56,1,11000000,Yes,3,3,3,10,8,3,Yes
+EMP015,Research & Development,Lab Technician,42,3,11000000,Yes,2,3,5,1,8,3,No
+EMP016,Sales,Sales Representative,39,12,11000000,Yes,1,4,7,8,7,2,Yes
+EMP017,Human Resources,HR Manager,54,15,11000000,Yes,3,3,5,4,5,4,Yes
+EMP018,Sales,Sales Executive,30,9,11000000,No,1,1,6,15,5,2,Yes
+EMP019,Finance,Finance Manager,27,6,11000000,Yes,2,2,8,14,1,1,Yes
+EMP020,IT,Systems Analyst,23,1,11000000,No,3,2,5,30,4,4,Yes
+EMP021,Finance,Accountant,28,7,11000000,Yes,3,3,2,9,0,3,Yes
+EMP022,Research & Development,Research Scientist,52,2,11000000,No,1,4,0,25,8,4,No
+EMP023,Operations,Process Associate,45,12,11000000,Yes,3,3,7,30,7,3,No
+EMP024,Operations,Operations Executive,31,0,11000000,No,3,2,1,11,3,3,No
+EMP025,Finance,Financial Analyst,47,4,11000000,No,4,3,2,24,2,3,No
+EMP026,Sales,Sales Executive,51,11,11000000,No,2,3,4,2,1,3,No
+EMP027,Research & Development,Lab Technician,25,3,11000000,Yes,4,2,6,29,8,4,No
+EMP028,Sales,Sales Manager,51,19,11000000,Yes,3,1,8,16,5,2,Yes
+EMP029,Sales,Sales Representative,39,12,11000000,No,4,3,4,8,5,4,Yes
+EMP030,IT,Systems Analyst,25,2,11000000,Yes,4,3,5,22,3,4,Yes
+EMP031,IT,Systems Analyst,35,7,11000000,Yes,2,4,2,17,3,3,No
+EMP032,Operations,Operations Manager,56,7,11000000,No,3,4,7,1,6,4,No
+EMP033,Research & Development,R&D Engineer,45,2,11000000,No,3,1,1,3,4,4,No
+EMP034,Research & Development,Research Scientist,38,0,11000000,No,4,1,2,12,8,4,No
+EMP035,Research & Development,Research Scientist,25,3,11000000,No,3,1,8,21,8,1,Yes
+EMP036,Sales,Sales Manager,50,16,11000000,No,3,1,1,1,0,1,No
+EMP037,Sales,Sales Manager,30,2,11000000,Yes,4,4,7,4,6,3,Yes
+EMP038,Research & Development,Lab Technician,29,1,11000000,No,3,3,1,3,7,2,No
+EMP039,Sales,Sales Executive,32,1,11000000,No,3,1,6,3,5,1,No
+EMP040,IT,IT Support Analyst,28,2,11000000,Yes,4,3,0,17,7,3,Yes
+EMP041,Research & Development,Research Scientist,57,11,11000000,No,3,3,2,14,8,2,No
+EMP042,Finance,Finance Manager,39,2,11000000,Yes,2,2,1,19,3,3,Yes
+EMP043,IT,Software Engineer,37,14,11000000,No,2,1,1,9,3,3,No
+EMP044,Research & Development,Lab Technician,42,12,11000000,No,3,2,6,8,7,3,No
+EMP045,Finance,Accountant,35,14,11000000,No,4,4,4,26,4,3,No
+EMP046,Finance,Accountant,52,8,11000000,Yes,1,4,4,25,0,3,Yes
+EMP047,Research & Development,R&D Engineer,33,0,11000000,Yes,4,4,6,13,3,2,Yes
+EMP048,Research & Development,Lab Technician,35,7,11000000,No,4,2,8,24,6,3,No
+EMP049,IT,IT Support Analyst,22,1,11000000,No,2,2,1,13,7,4,No
+EMP050,Sales,Sales Manager,58,13,11000000,No,3,1,1,26,6,3,Yes
+EMP051,Sales,Sales Executive,28,1,11000000,Yes,2,2,8,6,4,3,Yes
+EMP052,Sales,Sales Executive,31,9,11000000,No,3,3,7,24,6,1,No
+EMP053,Finance,Finance Manager,34,13,11000000,No,4,4,7,12,4,4,No
+EMP054,IT,IT Support Analyst,34,8,11000000,No,1,3,4,30,8,3,No
+EMP055,IT,Software Engineer,29,2,11000000,No,3,2,0,5,5,1,No
+EMP056,Finance,Accountant,45,14,11000000,No,3,3,8,20,8,3,No
+EMP057,Research & Development,Lab Technician,54,1,11000000,No,3,3,1,29,5,4,No
+EMP058,Human Resources,HR Manager,49,20,11000000,Yes,2,1,6,16,6,3,Yes
+EMP059,Sales,Sales Executive,58,5,11000000,No,1,3,3,17,7,4,Yes
+EMP060,Sales,Sales Executive,35,14,11000000,Yes,3,3,0,20,6,4,No
+EMP061,IT,IT Support Analyst,23,2,11000000,No,4,1,2,29,4,3,No
+EMP062,Research & Development,R&D Engineer,55,12,11000000,Yes,4,2,6,24,7,3,Yes
+EMP063,Human Resources,HR Executive,32,6,11000000,Yes,1,2,7,14,6,4,Yes
+EMP064,Finance,Finance Manager,37,9,11000000,No,4,3,1,23,5,3,No
+EMP065,IT,IT Support Analyst,26,0,11000000,Yes,2,1,3,10,4,3,Yes
+EMP066,Human Resources,HR Manager,57,20,11000000,No,2,4,6,12,2,3,No
+EMP067,Human Resources,HR Manager,49,4,11000000,No,2,2,5,9,2,2,No
+EMP068,Research & Development,Research Scientist,51,12,11000000,No,3,4,7,18,6,4,No
+EMP069,Sales,Sales Representative,28,1,11000000,Yes,3,4,5,24,4,3,No
+EMP070,Research & Development,R&D Engineer,25,1,11000000,Yes,1,3,0,8,4,3,Yes
+EMP071,Sales,Sales Representative,36,12,11000000,No,2,2,0,15,3,3,Yes
+EMP072,Research & Development,Lab Technician,53,3,11000000,No,3,2,0,13,3,4,No
+EMP073,Finance,Financial Analyst,33,7,11000000,No,3,2,2,23,2,4,No
+EMP074,Sales,Sales Manager,48,4,11000000,Yes,2,4,1,3,0,2,Yes
+EMP075,Sales,Sales Manager,44,9,11000000,No,3,4,2,15,0,4,No
+EMP076,Research & Development,R&D Engineer,50,20,11000000,Yes,4,3,7,30,5,4,No
+EMP077,Research & Development,Research Scientist,33,7,11000000,No,2,3,7,20,2,1,No
+EMP078,IT,IT Support Analyst,22,1,11000000,No,3,3,1,25,2,4,Yes
+EMP079,Human Resources,HR Manager,27,4,11000000,Yes,3,4,6,8,0,1,No
+EMP080,Finance,Accountant,26,3,11000000,No,3,3,8,6,2,1,No
+EMP081,IT,IT Support Analyst,46,20,11000000,Yes,3,2,7,26,7,2,No
+EMP082,Research & Development,Lab Technician,36,12,11000000,No,3,3,6,22,8,3,Yes
+EMP083,Finance,Financial Analyst,51,7,11000000,Yes,1,4,4,20,3,3,No
+EMP084,Sales,Sales Executive,28,5,11000000,No,4,2,1,11,4,3,No
+EMP085,Sales,Sales Representative,41,1,11000000,No,4,3,6,14,0,4,No
+EMP086,Sales,Sales Representative,25,0,11000000,No,1,4,1,30,3,3,No
+EMP087,IT,IT Support Analyst,33,4,11000000,No,3,3,5,18,8,3,No
+EMP088,Research & Development,Lab Technician,36,12,11000000,Yes,3,2,1,1,8,2,No
+EMP089,Sales,Sales Representative,54,7,11000000,Yes,2,3,2,2,4,2,Yes
+EMP090,Human Resources,HR Executive,57,5,11000000,No,1,2,5,5,2,4,No
+EMP091,Sales,Sales Executive,58,12,11000000,No,1,2,8,29,2,3,No
+EMP092,IT,Systems Analyst,44,8,11000000,Yes,2,2,4,4,7,3,Yes
+EMP093,Research & Development,R&D Engineer,35,12,11000000,No,4,2,3,19,8,2,Yes
+EMP094,Research & Development,Lab Technician,31,1,11000000,Yes,3,3,7,6,2,3,No
+EMP095,Research & Development,R&D Engineer,34,7,11000000,Yes,2,2,4,2,8,4,Yes
+EMP096,IT,Software Engineer,40,9,11000000,No,3,2,4,11,1,4,No
+EMP097,Research & Development,Research Scientist,28,2,11000000,Yes,2,1,4,12,1,4,Yes
+EMP098,Sales,Sales Executive,39,18,11000000,No,2,4,3,5,7,4,Yes
+EMP099,Sales,Sales Manager,56,14,11000000,Yes,3,4,3,20,5,4,Yes
+EMP100,Operations,Operations Executive,56,11,11000000,No,1,4,3,9,2,1,Yes
