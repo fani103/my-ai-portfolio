@@ -1,0 +1,6 @@
+.env
+.groqenv/
+__pycache__/
+*.pyc
+.venv/
+venv/
