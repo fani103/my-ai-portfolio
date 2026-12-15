@@ -1,4 +1,3 @@
-```python
 import os
 
 import pandas as pd
@@ -452,4 +451,3 @@ st.caption(
     "HR Attrition Insight Generator | "
     "Powered by Streamlit, Pandas and Groq AI"
 )
-```
