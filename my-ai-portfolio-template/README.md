@@ -1,25 +1,99 @@
-# My AI Portfolio
 
-**Name:** Boya Faneesh
-**Course:** Generative AI Module, SIST Phase 3 Technical Training
-**Batch / Year:** 3rd Year
+# AI Learning Portfolio
 
-## About me
-I am a web developer and YouTube creator (Code With Fani) who teaches web development through tutorials. I use AI to write better prompts, debug code, build projects and save time on everyday work.
+**Name:** Boya Faneesh  
+**Course:** B.E. Computer Science and Engineering  
+**Institution:** Sathyabama Institute of Science and Technology  
+**Academic Period:** 2024–2028  
 
-## Skills I learned
-- Prompt engineering: role, context, constraints, few-shot prompting, before/after testing on 4 AI tools
-- Python, Pandas and Streamlit for AI-powered apps
-- Calling LLM APIs (Groq) and understanding tokenization
-- Finding and fixing bugs with AI, and verifying AI output before trusting it
-- Using AI for summaries, professional emails and slide outlines
+## About Me
 
-## My work
-| Day | Folder | What is inside |
-|-----|--------|----------------|
-| 1 | [day1](day1/) | Hallucination log, tool comparison |
-| 2 | [1-prompt-templates](1-prompt-templates/) | 5 best prompts, before and after, score sheet |
-| 3-4 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
-| 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
-| 5 | [4-mini-project](4-mini-project/) | HR Attrition Insight Generator and my role |
-| 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
+I am a Computer Science and Engineering student interested in Artificial Intelligence, Full Stack Development, Data Analytics, and software development.
+
+This repository documents my AI learning journey, practical exercises, experiments, and projects. It demonstrates how I use AI tools for learning, coding, research, problem-solving, and productivity.
+
+## Technical Skills
+
+- **Programming Languages:** Python, Java, C
+- **Development:** Full Stack Development
+- **Artificial Intelligence:** AI Tools, Prompt Engineering
+- **Data:** Data Analytics Fundamentals
+- **Database:** Supabase
+- **Design:** UI/UX Design using Figma
+
+## Repository Structure
+
+| Folder / File | Description |
+|---|---|
+| `day1/` | AI prompt experiments, hallucination log, and tool comparison |
+| `lab-inputs/` | Sample emails for AI classification exercises |
+| `3-productivity/` | AI-generated summaries, emails, and presentation materials |
+| `AI_Coding/` | AI-assisted coding, debugging, and testing evidence |
+| `5-reflection.md` | Learning outcomes, challenges, and future improvements |
+
+*Folder names may differ depending on the final repository structure.*
+
+## Practical Activities
+
+### 1. Prompt Engineering
+- Created and tested AI prompts.
+- Compared responses before and after prompt improvements.
+- Evaluated response quality.
+
+### 2. AI Tool Comparison
+Explored and compared:
+- ChatGPT
+- Google Gemini
+- Claude
+
+### 3. Hallucination Tracking
+Recorded examples of potentially incorrect AI-generated information and the importance of verification.
+
+### 4. AI-Assisted Coding
+Practised understanding code, identifying errors, debugging, and testing solutions.
+
+### 5. Productivity with AI
+Used AI tools to prepare:
+- Project summaries
+- Professional emails
+- PowerPoint presentations
+
+## Mini Project: HR Attrition Insight Generator
+
+**Project Overview:**
+
+HR Attrition Insight Generator is an AI-powered application designed to help users explore employee attrition data and understand workforce trends.
+
+**Technology Stack:**
+- Python
+- Streamlit
+- Pandas
+- Groq API
+
+**Live Application:**  
+[Open HR Attrition Insight Generator](https://hr-attrition-chatbot.streamlit.app/)
+
+## Learning Outcomes
+
+Through these activities, I developed an understanding of:
+
+- Effective prompt engineering.
+- Responsible AI usage and fact-checking.
+- AI-assisted programming and debugging.
+- Comparing different AI tools.
+- Applying AI to practical productivity tasks.
+- Building an AI-powered application.
+
+## Future Goals
+
+- Improve my programming and problem-solving skills.
+- Explore Machine Learning and advanced AI concepts.
+- Develop practical AI-powered applications.
+- Strengthen my Full Stack Development skills.
+- Build projects that solve real-world problems.
+
+---
+
+**Created by Boya Faneesh**  
+B.E. Computer Science and Engineering  
+Sathyabama Institute of Science and Technology
