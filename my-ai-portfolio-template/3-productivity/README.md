@@ -1,7 +1,7 @@
-# Email Sample: Job Application to HR
+# Email Sample: Internship Application to HR
 
 **Prompt used:**
-> Write a professional email to an HR representative applying for an internship. Include my educational background, technical skills, project experience, and interest in learning. Keep it concise and professional.
+> Write a professional email to an HR representative applying for a Software Development Internship. Include my education, technical skills, projects, internship experience, and willingness to learn. Keep it moderately detailed and professional.
 
 ## AI-Generated Email
 
@@ -10,19 +10,23 @@
 
 Dear HR Team,
 
-I am writing to express my interest in a Software Development Internship opportunity at your organization.
+I hope you are doing well.
 
-I am currently pursuing a B.E. in Computer Science and Engineering at Sathyabama Institute of Science and Technology. I have knowledge of Python, Java, C, Full Stack Development, and Data Analytics.
+I am writing to express my interest in the Software Development Internship opportunity at your organization. I am currently pursuing a B.E. in Computer Science and Engineering at Sathyabama Institute of Science and Technology.
 
-I have developed projects including a Canteen Management System and an HR Attrition Insight Generator using Python, Streamlit, Pandas, and Groq AI. I have also completed web development and data analytics internship training.
+I have developed skills in Python, Java, C, Full Stack Development, and Data Analytics. As part of my practical learning, I have worked on projects such as a Canteen Management System and an HR Attrition Insight Generator using Python, Streamlit, Pandas, and Groq AI.
 
-I am eager to apply my technical skills, gain practical industry experience, and contribute to your team.
+I have also completed web development internship training with InternNova and data analytics virtual internship training with Edunet Foundation. These experiences helped me improve my technical knowledge, problem-solving abilities, and understanding of real-world applications.
 
-Please find my resume attached for your consideration. I would appreciate the opportunity to discuss my application.
+I am eager to gain industry experience, learn from experienced professionals, and contribute to your development team.
 
-Thank you for your time.
+I have attached my resume for your review. I would appreciate the opportunity to discuss my qualifications further.
+
+Thank you for your time and consideration.
 
 Best regards,  
 **Boya Faneesh**  
+B.E. Computer Science and Engineering  
+Sathyabama Institute of Science and Technology  
 GitHub: https://github.com/fani103  
 LinkedIn: [Add your LinkedIn profile URL]
