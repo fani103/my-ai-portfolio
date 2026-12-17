@@ -1,25 +1,28 @@
-**To:** campustraining_chn@time4education.com
+# Email Sample: Request for Portfolio Re-check
 
-**Subject:** Request for Re-check – Updated AI Portfolio | Boya Faneesh
+**Prompt used:**
+> Write a short, polite, professional email to my trainer saying I have updated my GitHub AI portfolio after the review feedback and ask for a re-check. List the 4 points I fixed. Keep it under 150 words.
+
+## AI-Generated Email
+
+**To:** campustraining_chn@time4education.com
+**Subject:** AI Portfolio Updated - Request for Re-check (Boya Faneesh)
 
 Dear Training Team,
 
-Thank you for reviewing my GitHub AI portfolio and providing valuable feedback.
+Thank you for reviewing my GitHub AI portfolio and for the clear feedback.
 
-I have updated my existing repository based on the review comments. The following improvements have been completed:
+I have updated the same repository (https://github.com/fani103/my-ai-portfolio) with these changes:
 
-1. **README:** Added my name, course, and technical skills.
-2. **AI Coding:** Added bug-fixing documentation with test evidence.
-3. **Productivity:** Added a tokenization summary, professional email, and project presentation outline.
-4. **Reflection:** Updated my reflection with specific examples from my learning and project experience.
+1. **README:** added my name, course and skills.
+2. **AI coding:** added a bug I found and fixed in my mini-project, with a test script.
+3. **Productivity:** added a summary, an email and a slide outline.
+4. **Reflection:** rewrote the reflection with specific examples from my work.
 
-**GitHub Repository:**  
-https://github.com/fani103/my-ai-portfolio
+Kindly re-check the portfolio at your convenience. Please let me know if anything else is needed.
 
-I kindly request you to review my updated portfolio and reconsider my evaluation.
+Thank you for your guidance.
 
-Thank you for your guidance and support.
-
-Best regards,  
-**Boya Faneesh**  
+Regards,
+Boya Faneesh
 SIST Phase 3 Technical Training
