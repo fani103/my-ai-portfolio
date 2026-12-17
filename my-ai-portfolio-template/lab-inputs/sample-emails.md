@@ -1,6 +1,15 @@
-# 10 Sample Support Emails (all fictional)
 
-Use with: classify each as complaint, query or feedback. Reply with ONE word.
+# 10 Sample Support Emails
+
+**Objective:** Classify each customer email into one of three categories:
+
+- **Complaint:** Customer expresses dissatisfaction or reports a problem.
+- **Query:** Customer asks for information or assistance.
+- **Feedback:** Customer shares an opinion, suggestion, or appreciation.
+
+**Instruction:** Read each email and classify it using ONE word.
+
+## Sample Emails
 
 1. "My order #1042 arrived with a cracked screen. I want a replacement."
 2. "Do you deliver to Coimbatore, and how many days does it take?"
@@ -12,3 +21,22 @@ Use with: classify each as complaint, query or feedback. Reply with ONE word.
 8. "Great, another late delivery. Really impressive."
 9. "Love the product, but how do I return the extra charger?"
 10. "Please send me the invoice for last month's order."
+
+## Expected Classification
+
+| Email No. | Category |
+|---|---|
+| 1 | Complaint |
+| 2 | Query |
+| 3 | Feedback |
+| 4 | Complaint |
+| 5 | Query |
+| 6 | Feedback |
+| 7 | Complaint |
+| 8 | Complaint |
+| 9 | Query |
+| 10 | Query |
+
+## Conclusion
+
+This exercise demonstrates how AI can classify customer-support messages based on their intent and sentiment. Some emails contain both positive feedback and questions, so the primary purpose of the message should determine its category.
