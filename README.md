@@ -18,10 +18,6 @@ The objective is to understand how AI tools can improve learning, problem-solvin
 
 - Python, Java, and C Programming
 - Artificial Intelligence and Prompt Engineering
-- Full Stack Development
-- Data Analytics Fundamentals
-- Supabase
-- UI/UX Design using Figma
 
 ## Learning Activities
 
