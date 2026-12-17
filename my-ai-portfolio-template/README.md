@@ -15,11 +15,7 @@ This repository documents my AI learning journey, practical exercises, experimen
 ## Technical Skills
 
 - **Programming Languages:** Python, Java, C
-- **Development:** Full Stack Development
 - **Artificial Intelligence:** AI Tools, Prompt Engineering
-- **Data:** Data Analytics Fundamentals
-- **Database:** Supabase
-- **Design:** UI/UX Design using Figma
 
 ## Repository Structure
 
