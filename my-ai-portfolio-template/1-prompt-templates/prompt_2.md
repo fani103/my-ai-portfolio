@@ -1,32 +1,30 @@
-# Prompt 01: prompt structure
 
-**Task:** what I wanted the AI to do
+# Prompt 01: Prompt Structure
+
+**Task:** Summarize a long text about Anthropic using a concise, formal, and technically accurate summary.
 
 ## Weak prompt (before)
-```
+```text
 Summarize the text below - <content in Anthropic : source - Wikipedia>
 ```
 
 ## Improved prompt (after)
-```
-Summarize the text below
+```text
+Summarize the text below.
 
-CONSTRAINTS :
+CONSTRAINTS:
 - Maximum 60 words
-- Exactly 3 bullet points 
-- Include technical jargons
+- Exactly 3 bullet points
+- Include technical jargon
 - Do not add facts or citations that are not in the text
 
-TONE : Explain in a formal Manner.
+TONE: Explain in a formal manner.
 
-TEXT : Anthropic, PBC (stylized as ANTHROP\C and A\) is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California.[11][12][13] Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively.[14] Anthropic's initial public offering in November 2026 was the largest ever by amount raised, valuing it around $1.5 trillion, the world's most valuable AI pure play.[15]
-Anthropic develops the LLM Claude in four tiers: Fable, Opus, Sonnet, and Haiku.[16] Claude is accessible via an online chatbot, an API, and Anthropic's agent harnesses: Claude Code, Cowork, Design, and Science.[17][18] Its model class Claude Mythos, a less restricted version of Fable, is available only to approved US organizations with a cybersecurity and life sciences focus. Anthropic's Project Panama buys and destructively scans millions of books to provide training data for Claude.[19] Before Project Panama, Anthropic downloaded pirated books and was sued, settling in 2025 a copyright infringement lawsuit from authors for $1.5 billion.[20]
-Anthropic conducts LLM research including on mechanistic interpretability, safety, alignment, and societal impact. Notable researchers working at Anthropic include Andrej Karpathy, John M. Jumper, Jan Leike, Chris Olah, and Amanda Askell. In 2026, Anthropic employee Levent Alpöge worked with Claude models to produce major mathematical solutions, including the generalized Riemann hypothesis.
-Anthropic's organizational culture is influenced by effective altruism and the rationalist community.[21][22][23] Anthropic describes advanced AI as a potential existential risk to humanity.[24] Along with other major frontier AI companies, it has faced repeated protests from those who favor banning the development of superintelligence.[25]
-In business, Anthropic partners with cloud providers including Palantir. From 2024, Claude was used by the US Department of Defense (DoD) and the Intelligence Community. In 2026, Claude was used in the Iran war and the US intervention in Venezuela.[26] In February, the DoD demanded the use of Claude for all lawful purposes, but Anthropic refused to drop restrictions against mass domestic surveillance and fully autonomous weapons. The dispute led the Trump administration to phase out Anthropic products from government use; the DoD completed this in October.
+TEXT: Anthropic information provided from Wikipedia.
 ```
 
 ## Scores (1 to 5)
+
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
 | ChatGPT | before | 5 | 4 | 4 | 3 |
@@ -39,10 +37,24 @@ In business, Anthropic partners with cloud providers including Palantir. From 20
 | Copilot | after | 5 | 4 | 4 | 4 |
 
 ## Failure observed
-The summary exceeded the word limit.
+
+The AI-generated summaries sometimes exceeded the requested word limit and did not consistently follow the expected summary structure. Some responses also needed better accuracy when selecting important technical information from the source text.
+
 ## Change made
 
+Added specific constraints, including a maximum of 60 words, exactly three bullet points, technical terminology, and a formal tone. Also instructed the AI not to introduce external facts or unsupported citations.
+
 ## Result after change
-Improved / No change / Worse
+
+**Improved**
+
+| Tool | Before Average | After Average |
+|------|---------------|--------------|
+| ChatGPT | 4.00/5 | 4.75/5 |
+| Gemini | 3.75/5 | 4.75/5 |
+| Claude | 4.00/5 | 4.75/5 |
+| Copilot | 3.75/5 | 4.25/5 |
 
 ## Honest conclusion
+
+The improved prompt produced more consistent and structured summaries across all four AI tools. ChatGPT, Gemini, and Claude achieved the highest after-prompt average of 4.75/5. Copilot also improved from 3.75 to 4.25. Adding clear word limits, formatting requirements, tone instructions, and source restrictions helped improve the quality of the responses. However, the accuracy scores show that AI-generated summaries should still be checked against the original source.
