@@ -1,28 +1,32 @@
-# Email Sample: Request for Portfolio Re-check
+# Email Sample: Internship Application to HR
 
 **Prompt used:**
-> Write a short, polite, professional email to my trainer saying I have updated my GitHub AI portfolio after the review feedback and ask for a re-check. List the 4 points I fixed. Keep it under 150 words.
+> Write a professional email to an HR representative applying for a Software Development Internship. Include my education, technical skills, projects, internship experience, and willingness to learn. Keep it moderately detailed and professional.
 
 ## AI-Generated Email
 
-**To:** campustraining_chn@time4education.com
-**Subject:** AI Portfolio Updated - Request for Re-check (Boya Faneesh)
+**To:** HR Team  
+**Subject:** Application for Software Development Internship – Boya Faneesh
 
-Dear Training Team,
+Dear HR Team,
 
-Thank you for reviewing my GitHub AI portfolio and for the clear feedback.
+I hope you are doing well.
 
-I have updated the same repository (https://github.com/fani103/my-ai-portfolio) with these changes:
+I am writing to express my interest in the Software Development Internship opportunity at your organization. I am currently pursuing a B.E. in Computer Science and Engineering at Sathyabama Institute of Science and Technology.
 
-1. **README:** added my name, course and skills.
-2. **AI coding:** added a bug I found and fixed in my mini-project, with a test script.
-3. **Productivity:** added a summary, an email and a slide outline.
-4. **Reflection:** rewrote the reflection with specific examples from my work.
+I have developed skills in Python, Java, C, Full Stack Development, and Data Analytics. As part of my practical learning, I have worked on projects such as a Canteen Management System and an HR Attrition Insight Generator using Python, Streamlit, Pandas, and Groq AI.
 
-Kindly re-check the portfolio at your convenience. Please let me know if anything else is needed.
+I have also completed web development internship training with InternNova and data analytics virtual internship training with Edunet Foundation. These experiences helped me improve my technical knowledge, problem-solving abilities, and understanding of real-world applications.
 
-Thank you for your guidance.
+I am eager to gain industry experience, learn from experienced professionals, and contribute to your development team.
 
-Regards,
-Boya Faneesh
-SIST Phase 3 Technical Training
+I have attached my resume for your review. I would appreciate the opportunity to discuss my qualifications further.
+
+Thank you for your time and consideration.
+
+Best regards,  
+**Boya Faneesh**  
+B.E. Computer Science and Engineering  
+Sathyabama Institute of Science and Technology  
+GitHub: https://github.com/fani103  
+LinkedIn: [Add your LinkedIn profile URL]
