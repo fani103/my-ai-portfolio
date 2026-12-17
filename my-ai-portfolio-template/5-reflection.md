@@ -1,30 +1,42 @@
-Reflection
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .highlight {
+    background-color: yellow;
+    font-weight: bold;
+    padding: 2px 4px;
+  }
+</style>
+</head>
+<body>
 
-What AI did well
-Provided quick responses and helped generate ideas.
+<h2>Reflection</h2>
 
-Simplified complex information and made it easier to understand.
+<h3>What AI did well</h3>
+<ul>
+  <li>Provided <span class="highlight">quick responses and helped generate ideas.</span></li>
+  <li>Simplified <span class="highlight">complex information and made it easier to understand.</span></li>
+  <li>Improved productivity by <span class="highlight">saving time and effort.</span></li>
+  <li>Offered <span class="highlight">suggestions and alternative approaches.</span></li>
+</ul>
 
-Improved productivity by saving time and effort.
+<h3>Where AI failed</h3>
+<ul>
+  <li>Sometimes provided <span class="highlight">inaccurate or incomplete information.</span></li>
+  <li>Lacked a clear understanding of the <span class="highlight">context or specific requirements.</span></li>
+  <li>Occasionally generated <span class="highlight">generic responses that needed improvement.</span></li>
+  <li>Relied on <span class="highlight">human verification for accuracy and relevance.</span></li>
+</ul>
 
-Offered suggestions and alternative approaches.
+<h3>What I will do differently</h3>
+<ul>
+  <li>Provide <span class="highlight">clearer and more specific prompts.</span></li>
+  <li><span class="highlight">Verify AI-generated information</span> before using it.</li>
+  <li>Use AI as a <span class="highlight">support tool rather than depending on it completely.</span></li>
+  <li>Apply my own <span class="highlight">knowledge, creativity, and critical thinking.</span></li>
+  <li><span class="highlight">Refine AI outputs</span> to make them more accurate and relevant.</li>
+</ul>
 
-Where AI failed
-Sometimes provided inaccurate or incomplete information.
-
-Lacked a clear understanding of the context or specific requirements.
-
-Occasionally generated generic responses that needed improvement.
-
-Relied on human verification for accuracy and relevance.
-
-What I will do differently
-Provide clearer and more specific prompts.
-
-Verify AI-generated information before using it.
-
-Use AI as a support tool rather than depending on it completely.
-
-Apply my own knowledge, creativity, and critical thinking.
-
-Refine AI outputs to make them more accurate and relevant.
+</body>
+</html>
