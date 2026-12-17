@@ -19,14 +19,14 @@ AUDIENCE: My trainer.
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before | 5 | 4 | 3 | 4 |
+| ChatGPT | after | 4 | 5 | 5 | 5 |
+| Gemini | before | 4 |3  | 4 | 3 |
+| Gemini | after |  5|  5|  4| 5 |
+| Claude | before | 4 | 4 | 4 | 5 |
+| Claude | after | 5 | 5 | 5 | 5 |
+| Copilot | before | 3 | 4 | 5 | 3 |
+| Copilot | after | 5 |4  | 4 |5  |
 
 ## Failure observed
 
