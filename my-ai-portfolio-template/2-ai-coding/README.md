@@ -1,6 +1,6 @@
 # 2-ai-coding
 
-**Author:** Boya Faneesh (Panii) | **Course:** Generative AI Module, SIST Phase 3 Technical Training
+**Author:** Boya Faneesh| **Course:** Generative AI Module, SIST Phase 3 Technical Training
 
 This folder shows how I use AI for coding: calling AI models from Python code, understanding how a language model reads text, and using AI to find and fix a real bug in my own project.
 
