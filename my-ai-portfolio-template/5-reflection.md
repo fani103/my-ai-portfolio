@@ -1,51 +1,26 @@
-
-# Project Reflection
+# Reflection
 
 **Boya Faneesh | Generative AI Module, SIST Phase 3**
 
-## 1. What I Learned
+## What AI did well
+- **Faster starts.** In my HR Attrition project, AI helped me move from an idea to a working Streamlit app much faster than writing everything alone.
+- **Clearer explanations.** Tokenization looked confusing until I ran my notebook and saw "Generative AI is Amazing" turn into 5 token IDs. AI explained each step in simple words.
+- **Better output from better prompts.** Day 2 showed this clearly. My weak prompt "Explain Photosynthesis" improved a lot after I added a role, audience, word limit and example. In my classification prompt, few-shot examples gave more consistent labels than zero-shot.
+- **Saved time on routine writing.** Summaries, emails and slide outlines took minutes instead of hours.
 
-During this AI learning journey, I learned how to use Artificial Intelligence tools effectively for programming, research, problem-solving, and productivity.
+## Where AI failed
+- **Ignored limits.** In my summary prompt (prompt 2), the AI went over the word limit even though I set a maximum.
+- **Missed problems in data.** The AI would have used my income column as an "HR factor" even though every employee had the same value (11,000,000). I only found this when I checked the data myself.
+- **Generic answers.** Without context, many answers were correct but too general to use directly.
+- **Different tools, different results.** ChatGPT, Gemini, Claude and Copilot scored differently on the same prompt, so no single tool was best every time.
 
-I gained practical experience in:
-- Writing effective prompts to get better AI responses.
-- Comparing different AI tools such as ChatGPT, Google Gemini, and Claude.
-- Identifying incorrect or misleading AI-generated information.
-- Using AI to understand code, identify bugs, and improve solutions.
-- Generating professional documents, summaries, emails, and presentations.
-- Building an AI-powered HR Attrition Insight Generator using Python and Streamlit.
+## What I will do differently
+- Write prompts with role, task, context, constraints and audience from the start.
+- Verify AI output against my own data and notes before using it. I now check data quality (for example with `nunique()`) before I trust a report.
+- Ask AI to give a check I can run, not just an opinion.
+- Use AI as a helper and keep the final decision and understanding with me.
 
-## 2. Challenges Faced
-
-Some challenges I faced during this journey were:
-- Writing clear and effective prompts.
-- Identifying hallucinations in AI-generated responses.
-- Verifying whether AI-generated code was correct.
-- Understanding errors and debugging application code.
-- Connecting AI capabilities with a practical project.
-
-I addressed these challenges by improving my prompts, checking official documentation, testing code, and reviewing AI-generated results.
-
-## 3. How AI Improved My Productivity
-
-AI tools helped me:
-- Save time when researching technical topics.
-- Understand programming concepts more easily.
-- Generate and improve code.
-- Organize project documentation.
-- Prepare summaries, emails, and presentations.
-- Explore solutions to technical problems.
-
-## 4. Key Takeaways
-
-1. AI is an assistant, not a replacement for human thinking.
-2. Clear prompts produce more useful responses.
-3. AI-generated information must be verified.
-4. Testing and debugging are essential when using AI-generated code.
-5. Different AI tools have different strengths.
-6. Responsible AI usage is important in real-world applications.
-
-## 5. Future Improvements
+## Future Improvements
 
 In the future, I would like to:
 - Improve my Python and problem-solving skills.
