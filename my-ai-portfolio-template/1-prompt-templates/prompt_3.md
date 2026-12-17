@@ -1,5 +1,5 @@
 
-# Prompt 01: Prompt Structure – Classification
+# Prompt 03: Few-Shot Prompting for Text Classification
 
 **Task:** Classify customer messages as a query, complaint, or feedback.
 
