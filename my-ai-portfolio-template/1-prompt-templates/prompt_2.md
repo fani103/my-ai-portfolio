@@ -1,5 +1,5 @@
 
-# Prompt 01: Prompt Structure
+# Prompt 02: Summarization with Constraints
 
 **Task:** Summarize a long text about Anthropic using a concise, formal, and technically accurate summary.
 
