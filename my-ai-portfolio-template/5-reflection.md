@@ -1,42 +1,4 @@
 
-# Reflection
-
-<style>
-.reflection-title {
-    font-size: 34px;
-    font-weight: 800;
-    color: #2563eb;
-    margin-bottom: 25px;
-}
-
-.reflection-section {
-    margin-top: 30px;
-    margin-bottom: 25px;
-}
-
-.reflection-section h2 {
-    font-size: 23px;
-    font-weight: 700;
-    color: #2563eb;
-    border-bottom: 2px solid #dbeafe;
-    padding-bottom: 10px;
-}
-
-.reflection-section p {
-    font-size: 17px;
-    line-height: 1.8;
-    margin: 14px 0;
-    color: #374151;
-}
-
-.reflection-section strong {
-    color: #111827;
-    font-weight: 700;
-}
-</style>
-
-<div class="reflection-title">My AI Learning Reflection</div>
-
 <div class="reflection-section">
 
 ## What AI did well
