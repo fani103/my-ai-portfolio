@@ -29,4 +29,4 @@ ids = tok.encode(text)
 print(ids)   # [8645, 876, 9552, 318, 23181]
 ```
 
-**What I learned:** the model never sees the words themselves. It only sees the ID numbers, so the number of tokens can be different from the number of words.
+**What I learned:** The language model processes numerical token IDs rather than directly processing the original text as words.
