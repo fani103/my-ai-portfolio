@@ -2,7 +2,7 @@
 
 **Name:** Boya Faneesh
 **Course:** Generative AI Module, SIST Phase 3 Technical Training
-**Batch / Year:** 2026
+**Batch / Year:** 3rd Year
 
 ## About me
 I am a web developer and YouTube creator (Code With Fani) who teaches web development through tutorials. I use AI to write better prompts, debug code, build projects and save time on everyday work.
