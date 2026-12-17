@@ -3,6 +3,7 @@
 <html>
 <head>
     <title>Reflection</title>
+
     <style>
         .highlight {
             background-color: yellow;
@@ -11,6 +12,7 @@
         }
     </style>
 </head>
+
 <body>
 
     <h2>Reflection</h2>
