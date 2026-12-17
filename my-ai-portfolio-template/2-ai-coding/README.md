@@ -1,6 +1,6 @@
 # 2-ai-coding
 
-**Author:** Boya Faneesh | **Course:** Generative AI Module, SIST Phase 3 Technical Training
+**Author:** Boya Faneesh (Panii) | **Course:** Generative AI Module, SIST Phase 3 Technical Training
 
 This folder shows how I use AI for coding: calling AI models from Python code, understanding how a language model reads text, and using AI to find and fix a real bug in my own project.
 
@@ -12,8 +12,8 @@ This folder shows how I use AI for coding: calling AI models from Python code, u
 |------|------|------------|
 | `GenAI_foundations (1).ipynb` | Notebook | Tokenizer demo: GPT-2 turns "Generative AI is Amazing" into 5 token IDs |
 | `Groq_bot.ipynb` | Notebook | Python code that calls the Groq API (model `openai/gpt-oss-120b`) and prints the answer |
-| `bug-fix.md` | Write-up | **Bug found and fixed**: problem, proof, fix, test and lesson |
-| `bug_demo.py` | Script | Reproduces the bug (before) and proves the fix (after) |
+| `bug-fix.md` | Write-up | **Two bugs found and fixed**: problem, proof, fix, tests and lessons |
+| `bug_demo.py` | Script | Reproduces the constant-column bug (before) and proves the fix (after) |
 | `README.md` | Guide | This file |
 
 ---
@@ -82,19 +82,17 @@ print(ids)
 
 ---
 
-## 4. Bug Found and Fixed
+## 4. Bugs Found and Fixed
 
-**Where:** my mini-project `4-mini-project/app.py` (HR Attrition Insight Generator)
+**Where:** my mini-project `4-mini-project` (HR Attrition Insight Generator). Two bugs, both fixed and tested.
 
-**Bug in one line:** the `Monthly_Income_INR` column has the same value (11,000,000) in all 100 employees, but the app still sent it to the AI as a factor that explains attrition.
+| | Bug 1: header spaces | Bug 2: constant column |
+|---|---|---|
+| Problem | A CSV with headers like ` Department ` was rejected as "Missing required columns" | `Monthly_Income_INR` is 11,000,000 for all 100 employees, but was still sent to the AI as a factor |
+| Fix | `normalize_headers()` in `data_utils.py` trims spaces; `app.py` calls it after reading the CSV | `app.py` skips columns with one repeated value and shows a warning |
+| Test | `python -m unittest test_data_utils -v` (5 tests, in `4-mini-project`) | `python bug_demo.py` (BEFORE and AFTER) |
 
-| Item | Details |
-|------|---------|
-| Problem | A column with one repeated value cannot explain who leaves, but the AI report treated it as a factor |
-| Proof | `nunique()` showed 1 unique value for income, while other columns had 4 to 35 |
-| Fix | The app now skips any column with one repeated value and shows a warning to the user |
-| Test | `python bug_demo.py` prints BEFORE and AFTER and ends with "Test passed" |
-| Full details | See [bug-fix.md](bug-fix.md) |
+Full details: [bug-fix.md](bug-fix.md)
 
 ---
 
@@ -106,11 +104,14 @@ print(ids)
 3. Run the cells from top to bottom (`Shift + Enter`).
 4. For `GenAI_foundations (1).ipynb`, run it in Colab where `transformers` is available. If it is missing, run `!pip install transformers` first.
 
-### Bug demo (on your computer)
+### Bug demo and tests (on your computer)
 ```bash
 cd my-ai-portfolio-template/2-ai-coding
 pip install pandas
 python bug_demo.py
+
+cd ../4-mini-project
+python -m unittest test_data_utils -v
 ```
 The script reads `../4-mini-project/hr_attrition_100_employees.csv`, so keep the folder structure unchanged.
 
@@ -133,7 +134,7 @@ The script reads `../4-mini-project/hr_attrition_100_employees.csv`, so keep the
 - Understanding tokenization and token IDs
 - Keeping API keys secret
 - Checking data quality before trusting AI output
-- Finding a bug with AI help, reproducing it with a test, and fixing it
+- Finding bugs with AI help, reproducing them with tests, and fixing them
 - Explaining code and results in writing
 
 ## 8. Tools Used
