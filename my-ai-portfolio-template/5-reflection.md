@@ -1,46 +1,21 @@
-
 # Reflection
 
-<div class="reflection-section">
+**Boya Faneesh | Generative AI Module, SIST Phase 3**
 
 ## What AI did well
-
-<p>Provided <strong>quick responses and helped generate ideas</strong>, making it easier to start and complete tasks.</p>
-
-<p>Simplified <strong>complex information and made it easier to understand</strong>.</p>
-
-<p>Improved productivity by <strong>saving time and effort</strong>.</p>
-
-<p>Offered <strong>suggestions and alternative approaches</strong> that helped improve my work.</p>
-
-</div>
-
-<div class="reflection-section">
+- **Faster starts.** In my HR Attrition project, AI helped me move from an idea to a working Streamlit app much faster than writing everything alone.
+- **Clearer explanations.** Tokenization looked confusing until I ran my notebook and saw "Generative AI is Amazing" turn into 5 token IDs. AI explained each step in simple words.
+- **Better output from better prompts.** Day 2 showed this clearly. My weak prompt "Explain Photosynthesis" improved a lot after I added a role, audience, word limit and example. In my classification prompt, few-shot examples gave more consistent labels than zero-shot.
+- **Saved time on routine writing.** Summaries, emails and slide outlines took minutes instead of hours.
 
 ## Where AI failed
-
-<p>Sometimes provided <strong>inaccurate or incomplete information</strong>.</p>
-
-<p>Lacked a clear understanding of the <strong>context or specific requirements</strong>.</p>
-
-<p>Occasionally generated <strong>generic responses that needed improvement</strong>.</p>
-
-<p>Required <strong>human verification for accuracy and relevance</strong>.</p>
-
-</div>
-
-<div class="reflection-section">
+- **Ignored limits.** In my summary prompt (prompt 2), the AI went over the word limit even though I set a maximum.
+- **Missed problems in data.** The AI would have used my income column as an "HR factor" even though every employee had the same value (11,000,000). I only found this when I checked the data myself.
+- **Generic answers.** Without context, many answers were correct but too general to use directly.
+- **Different tools, different results.** ChatGPT, Gemini, Claude and Copilot scored differently on the same prompt, so no single tool was best every time.
 
 ## What I will do differently
-
-<p>Provide <strong>clearer and more specific prompts</strong> to get better results.</p>
-
-<p><strong>Verify AI-generated information</strong> before using it.</p>
-
-<p>Use AI as a <strong>support tool rather than depending on it completely</strong>.</p>
-
-<p>Apply my own <strong>knowledge, creativity, and critical thinking</strong>.</p>
-
-<p><strong>Refine AI outputs</strong> to make them more accurate and relevant.</p>
-
-</div>
+- Write prompts with role, task, context, constraints and audience from the start.
+- Verify AI output against my own data and notes before using it. I now check data quality (for example with `nunique()`) before I trust a report.
+- Ask AI to give a check I can run, not just an opinion.
+- Use AI as a helper and keep the final decision and understanding with me.
